@@ -1,0 +1,22 @@
+* {
+    background-image:();
+}
+
+nav ul {
+    list-style-type: none;
+       padding: 0;
+       margin: 0;
+       background-color: #333;
+       text-align: center;
+   }
+  nav li {
+       display: inline-block;
+       margin-right: 15px;
+   }
+  nav a {
+       text-decoration: none;
+       color: blue;
+   }
+   nav a:hover {
+       color: darkblue;
+   }
