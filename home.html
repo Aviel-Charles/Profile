@@ -4,26 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" type="text/css" href="styles.css">
+    <script src="js/script.js" defer></script>
     <title>My Profile</title>
 </head>
 
 <style>
 /* Local image inclusion */
 body {
-  background-image: url("images/Yeah, me too.png");
   background-repeat: no-repeat;
+    min-height: 100vh;
 }
 </style>
-<body>
-    <!-- Website introduction -->
-    <header class="header">
-        Main source of my information comes from my YouTube so
-        <a title="I upload my gameplay"
-           href="https://www.youtube.com/@playe9515">
-           check it out!
-        </a>
-    </header>
-
+<body id="homePage">
     <!--Website navigation-->
     <nav>
        <ul>
@@ -35,7 +27,6 @@ body {
 
     <!-- Main page content -->
     <main>
-
         <section>
             <h1>Hey</h1>
             <h2>Welcome to this website</h2>
@@ -52,6 +43,11 @@ body {
                 </a>
             </h2>
             <h6>There isn't much.</h6>
+        </section>
+
+        <section>
+            <button id="previousButton">You could</button>
+            <button id="nextButton">change image</button>
         </section>
 
     </main>

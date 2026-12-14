@@ -64,8 +64,8 @@ video, img {
 /* Footer */
 .footer {
     padding: 15px;
-    text-align: left;
-    border-left-style: solid;
+    text-align: right;
+    border-right-style: solid;
     border-color:purple ;
 }
 
